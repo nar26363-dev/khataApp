@@ -1,0 +1,15 @@
+{
+  "name": "khata-app",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Khata App built with Capacitor",
+  "scripts": {
+    "start": "npx cap serve",
+    "build": "echo \"No build step required for static app\""
+  },
+  "dependencies": {
+    "@capacitor/android": "^7.6.7",
+    "@capacitor/cli": "^7.6.7",
+    "@capacitor/core": "^7.6.7"
+  }
+}
